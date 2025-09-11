@@ -29,7 +29,7 @@
                         <i data-feather="users"></i>
                     </div>
                     <div>
-                        <h6 class="mb-0">Total Authors</h6>
+                        <h6 class="mb-0">Total Users</h6>
                         <h3 class="mb-0">{{ $totalAuthors }}</h3>
                     </div>
                 </div>
@@ -116,7 +116,7 @@
         <div class="col-md-6 mb-3">
             <div class="card shadow-sm border-0 bg-dark text-white">
                 <div class="card-body">
-                    <h6 class="mb-3">Aktivitas Mingguan</h6>
+                    <h6 class="mb-3">Weekly Activities</h6>
                     <canvas id="weeklyChart" height="300" style="max-height: 300px;"></canvas>
                 </div>
             </div>

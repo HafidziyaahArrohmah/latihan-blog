@@ -20,24 +20,11 @@ class AdminCategoryController extends Controller
      */
     public function index()
     {
-        // $this->authorize('admin');
 
         return view('dashboard.categories.index', [
             'categories' => Category::all()
         ]);
 
-        // $title = '';
-
-        // if (request('category')) {
-        //     $category = Category::firstWhere('slug', request('category'));
-        //     $title = ' in ' . $category->name;
-        // }
-
-        // return view('posts', [
-        //     "title" => "All Posts" . $title,
-        //     "active" => 'posts',
-        //     "posts" => Category::latest()->filter(request(['search', 'category']))->paginate(7)->withQueryString()
-        // ]);
     }
 
     /**
@@ -70,10 +57,6 @@ class AdminCategoryController extends Controller
      */
     public function show(category $category)
     {
-        // return view('dashboard.categories.show', [
-        //     'categories' => $category
-        // ]);
-
         return view('dashboard.categories.show', [
             'title' => 'Posts in ' . $category->name,
             'category' => $category,
@@ -102,10 +85,6 @@ class AdminCategoryController extends Controller
      */
     public function destroy(category $category)
     {
-        // Category::destroy($category->id);
-
-        // return redirect('/dashboard/categories')->with('success', 'Category has been deleted!');
-
         if ($category->post()->count() > 0) {
             // Hapus semua post yang terkait dengan kategori ini
             foreach ($category->post as $post) {

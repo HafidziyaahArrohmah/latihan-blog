@@ -1,11 +1,3 @@
-{{-- @extends('dashboard.layouts.main')
-
-@section('container')
-    <div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
-        <h1 class="h2">Welcome back, {{ auth()->user()->name }}</h1>
-    </div>
-@endsection --}}
-
 @extends('dashboard.layouts.main')
 
 @section('container')
@@ -14,7 +6,6 @@
     </div>
 
     {{-- Row atas: Published & Last Post --}}
-    {{-- Row atas --}}
     <div class="row mb-3">
         {{-- Kiri: Published & This Month --}}
         <div class="col-md-6">
@@ -50,7 +41,7 @@
         <div class="col-md-6">
             <div class="card shadow-sm border-0 bg-dark text-white h-100">
                 <div class="card-body">
-                    <h6 class="mb-3">Posting Terakhir</h6>
+                    <h6 class="mb-3">Last Post</h6>
                     @if ($lastPost)
                         <h5 class="mb-1 fw-semibold text-white">
                             {{ $lastPost->title }}
@@ -91,7 +82,7 @@
         <div class="col-md-6 mb-3">
             <div class="card shadow-sm border-0 bg-dark text-white">
                 <div class="card-body">
-                    <h6 class="mb-3">Aktivitas Mingguan</h6>
+                    <h6 class="mb-3">Weekly Activities</h6>
                     <canvas id="weeklyChart" height="300" style="max-height: 300px;"></canvas>
                 </div>
             </div>
